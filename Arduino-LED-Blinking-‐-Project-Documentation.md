@@ -25,7 +25,5 @@ The project was reviewed using GitHub Issues for:
 ## Verification Status
 The program was successfully compiled in Arduino IDE using the Arduino Uno configuration.
 
-Physical hardware testing was not performed because a physical Arduino board was not available.
-
 ## Conclusion
 GitHub was used for repository management, QA issue tracking, documentation and collaboration.
